@@ -1,0 +1,8 @@
+----------------------------------------
+ Open Source Manifesto
+ Date: 31 March 2026
+----------------------------------------
+
+I use Git every day, and it reminds me that open source is about Choice.
+If given the opportunity, I would build Study app and share it freely with the world.
+I believe knowledge should be open, accessible, and collaborative.
